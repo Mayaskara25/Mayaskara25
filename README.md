@@ -1,3 +1,5 @@
+<p align="center"><img src="./dna-gentle.svg" alt="Rotating DNA" width="100%"></p>
+
 ## Hi there 👋
 
 <!--
